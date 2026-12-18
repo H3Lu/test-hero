@@ -1,0 +1,1936 @@
+{
+  "synced_at": "2026-12-18T21:01:52+01:00",
+  "subjects": [
+    {
+      "id": 1,
+      "slug": "deutsch",
+      "name": "Deutsch",
+      "color": "#dc2626",
+      "icon": "✍️",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "slug": "englisch",
+      "name": "Englisch",
+      "color": "#2563eb",
+      "icon": "🇬🇧",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "slug": "mathematik",
+      "name": "Mathematik",
+      "color": "#7c3aed",
+      "icon": "📐",
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "slug": "biologie",
+      "name": "Biologie",
+      "color": "#059669",
+      "icon": "🧬",
+      "sort_order": 4
+    },
+    {
+      "id": 5,
+      "slug": "geschichte",
+      "name": "Geschichte",
+      "color": "#b45309",
+      "icon": "🏛️",
+      "sort_order": 5
+    },
+    {
+      "id": 6,
+      "slug": "geografie",
+      "name": "Geografie",
+      "color": "#0d9488",
+      "icon": "🌍",
+      "sort_order": 6
+    },
+    {
+      "id": 7,
+      "slug": "physik",
+      "name": "Physik",
+      "color": "#4f46e5",
+      "icon": "⚡",
+      "sort_order": 7
+    },
+    {
+      "id": 8,
+      "slug": "chemie",
+      "name": "Chemie",
+      "color": "#db2777",
+      "icon": "🧪",
+      "sort_order": 8
+    },
+    {
+      "id": 9,
+      "slug": "fremdsprache",
+      "name": "2. Fremdsprache / Latein",
+      "color": "#ea580c",
+      "icon": "🗣️",
+      "sort_order": 9
+    },
+    {
+      "id": 10,
+      "slug": "informatik",
+      "name": "Informatik",
+      "color": "#0284c7",
+      "icon": "💻",
+      "sort_order": 10
+    },
+    {
+      "id": 11,
+      "slug": "musik_kunst",
+      "name": "Musik & Kunst",
+      "color": "#9333ea",
+      "icon": "🎵",
+      "sort_order": 11
+    },
+    {
+      "id": 12,
+      "slug": "sonstiges",
+      "name": "Sonstiges",
+      "color": "#475569",
+      "icon": "📚",
+      "sort_order": 12
+    }
+  ],
+  "tests": [
+    {
+      "id": 4,
+      "subject_id": 3,
+      "subject_name": "Mathematik",
+      "subject_slug": "mathematik",
+      "subject_color": "#7c3aed",
+      "subject_icon": "📐",
+      "title": "2. Mathematik Schularbeit",
+      "exam_type": "Test",
+      "exam_date": "2026-12-21",
+      "days_until": 3,
+      "grade_level": "1. Klasse Gymnasium",
+      "description": "2. Mathematik-Schularbeit (1. Klasse Gymnasium): Variable, Terme, Gleichungen und Formeln (inkl. Brutto/Netto), Rechnen mit der Zeit sowie Geometrische Figuren (Strecke/Strahl/Gerade, Parallelität & Normalität, Rechteck & Quadrat, Winkel, Kreis & Kreisteile, Sekante/Tangente/Passante).",
+      "time_limit_minutes": 25,
+      "grading_scale": {
+        "1": 88,
+        "2": 75,
+        "3": 63,
+        "4": 50
+      },
+      "updated_at": "2026-12-18T20:35:18+01:00",
+      "questions": [
+        {
+          "id": 53,
+          "test_id": 4,
+          "qtype": "multiple_choice",
+          "topic": "Variable, Terme und Gleichungen",
+          "prompt": "In einem Bus sitzen 25 Personen. An der ersten Haltestelle steigen a Personen aus und anschließend steigen b Personen ein. Welcher Term beschreibt die neue Anzahl der Personen im Bus?",
+          "data": {
+            "options": [
+              "25 - a + b",
+              "25 + a - b",
+              "a - 25 + b",
+              "25 - (a + b)"
+            ],
+            "correct_index": 0
+          },
+          "hint": "Überlege dir für jede Veränderung, ob die Anzahl der Personen weniger (−) oder mehr (+) wird.",
+          "explanation": "Aussteigen bedeutet subtrahieren (− a), Einsteigen bedeutet addieren (+ b). Der richtige Term lautet daher 25 - a + b.",
+          "points": 1,
+          "difficulty": 1,
+          "sort_order": 0,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 54,
+          "test_id": 4,
+          "qtype": "cloze",
+          "topic": "Formeln (Brutto, Netto, Tara)",
+          "prompt": "Ergänze die Lücken zu den Formeln rund um Brutto und Netto:",
+          "data": {
+            "template": "Brutto ist immer das Ganze, Netto ist ein Teil davon. Beim Gewicht gilt: Bruttogewicht = {{Nettogewicht|Netto}} + {{Tara|Verpackung}}. Beim Einkaufen gilt: Bruttopreis = Nettopreis + {{MWSt.|Mehrwertsteuer|MWSt}}.",
+            "case_sensitive": false
+          },
+          "hint": "Wie nennt man das Gewicht der Verpackung und welche Steuer kommt beim Preis dazu?",
+          "explanation": "Merksatz: Brutto = Netto + Rest. Beim Gewicht ist der Rest die Tara (Verpackung), beim Preis die Mehrwertsteuer (MWSt.).",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 1,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 55,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Formeln anwenden",
+          "prompt": "Für das Gewicht einer Verpackung mit Inhalt gilt die Formel B = N + T (B = Bruttogewicht, N = Nettogewicht, T = Tara). Eine Packung Müsli hat ein Bruttogewicht von 850 g, die Verpackung (Tara) wiegt 120 g. Berechne das Nettogewicht N in Gramm.",
+          "data": {
+            "accepted_answers": [
+              "730",
+              "730 g",
+              "730g"
+            ],
+            "case_sensitive": false,
+            "placeholder": "z. B. 500 g"
+          },
+          "hint": "Setze die bekannten Werte in B = N + T ein und berechne N durch Subtraktion (N = B - T).",
+          "explanation": "Aus B = N + T folgt N = B - T. Eingesetzt ergibt das N = 850 g - 120 g = 730 g.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 2,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 56,
+          "test_id": 4,
+          "qtype": "multiple_choice",
+          "topic": "Rechnen mit der Zeit",
+          "prompt": "Wie viel sind 2,5 h mehrnamig geschrieben?",
+          "data": {
+            "options": [
+              "2 h 30 min",
+              "2 h 50 min",
+              "2 h 5 min",
+              "2 h 15 min"
+            ],
+            "correct_index": 0
+          },
+          "hint": "Eine Stunde hat 60 Minuten, nicht 100! Wie viele Minuten ist eine halbe Stunde (0,5 h)?",
+          "explanation": "Achtung, typische Falle: 1 h = 60 min, daher ist 0,5 h genau die Hälfte davon, also 30 min. Somit gilt: 2,5 h = 2 h 30 min.",
+          "points": 1,
+          "difficulty": 1,
+          "sort_order": 3,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 57,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Rechnen mit der Zeit",
+          "prompt": "Ein Zug fährt um 09:25 Uhr ab und erreicht sein Ziel um 14:10 Uhr. Berechne die Fahrtdauer (mehrnamig in h und min).",
+          "data": {
+            "accepted_answers": [
+              "4 h 45 min",
+              "4h 45min",
+              "4 Stunden 45 Minuten",
+              "4 Std. 45 Min."
+            ],
+            "case_sensitive": false,
+            "placeholder": "z. B. 3 h 20 min"
+          },
+          "hint": "Rechne am Zeitstrahl schrittweise bis zur nächsten vollen Stunde (10:00 Uhr), dann bis 14:00 Uhr und schließlich bis 14:10 Uhr.",
+          "explanation": "Von 09:25 bis 10:00 sind es 35 min, von 10:00 bis 14:00 sind es 4 h und bis 14:10 noch 10 min. Zusammen ergibt das 4 h 45 min.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 4,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 58,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Rechnen mit der Zeit",
+          "prompt": "Gib die Zeitdauer 2 d 15 h in Stunden (h) an.",
+          "data": {
+            "accepted_answers": [
+              "63",
+              "63 h",
+              "63h",
+              "63 Stunden"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Anzahl in Stunden …"
+          },
+          "hint": "Erinnere dich: 1 Tag (1 d) hat 24 Stunden.",
+          "explanation": "1 d = 24 h, also sind 2 d = 48 h. Addiert man die 15 h dazu, erhält man 48 h + 15 h = 63 h.",
+          "points": 1,
+          "difficulty": 2,
+          "sort_order": 5,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 59,
+          "test_id": 4,
+          "qtype": "matching",
+          "topic": "Strecke, Strahl, Gerade – Symbolik",
+          "prompt": "Ordne die mathematischen Schreibweisen ihrer richtigen Bedeutung zu:",
+          "data": {
+            "pairs": [
+              {
+                "left": "g ⊥ h",
+                "right": "g steht normal (im rechten Winkel) auf h"
+              },
+              {
+                "left": "e ∥ f",
+                "right": "e ist parallel zu f"
+              },
+              {
+                "left": "P ∈ g",
+                "right": "Der Punkt P liegt auf der Geraden g"
+              },
+              {
+                "left": "d(P, g)",
+                "right": "Normalabstand des Punktes P von der Geraden g"
+              }
+            ]
+          },
+          "hint": "Achte auf die Form der Symbole: Zwei parallele Striche stehen für parallel, ein umgedrehtes T für normal.",
+          "explanation": "In der Geometrie stehen ⊥ für normal (90°), ∥ für parallel, ∈ für 'liegt auf / ist Element von' und d(P, g) für den kürzesten (Normal-)Abstand.",
+          "points": 2,
+          "difficulty": 1,
+          "sort_order": 6,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 60,
+          "test_id": 4,
+          "qtype": "multi_select",
+          "topic": "Strecke, Strahl, Gerade",
+          "prompt": "Welche Aussagen über Linien, Parallelität und Normalität sind richtig?",
+          "data": {
+            "options": [
+              "Zwei Normale auf dieselbe Gerade sind zueinander parallel.",
+              "Man kann nur die Länge einer Strecke angeben, nicht aber die Länge eines Strahls oder einer Geraden.",
+              "Zwei Geraden, die im gezeichneten Heft-Ausschnitt keinen Schnittpunkt haben, sind immer parallel.",
+              "Ein Strahl hat sowohl einen Anfangspunkt als auch einen Endpunkt."
+            ],
+            "correct_indices": [
+              0,
+              1
+            ]
+          },
+          "hint": "Es sind genau 2 Aussagen richtig. Denke daran, dass man Geraden über den gezeichneten Ausschnitt hinaus verlängern kann.",
+          "explanation": "Zwei Normale auf dieselbe Gerade sind immer parallel, und nur Strecken haben eine endliche, messbare Länge. Ein Strahl hat nur einen Anfangspunkt, und nicht-parallele Geraden schneiden sich oft erst nach Verlängerung.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 7,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 61,
+          "test_id": 4,
+          "qtype": "flashcard",
+          "topic": "Strecke, Strahl, Gerade",
+          "prompt": "Begründe: 1) Warum kann man keinen 85 mm langen Strahl zeichnen? 2) Worin liegt der Unterschied zwischen den Schreibweisen AB und AB mit Überstrich (Länge der Strecke AB)?",
+          "data": {
+            "model_answer": "1) Ein Strahl hat zwar einen Anfangspunkt, aber keinen Endpunkt – er ist unendlich lang. Deshalb kann man keine bestimmte Länge (wie 85 mm) für einen Strahl angeben oder zeichnen; nur Strecken haben eine endliche Länge. 2) AB bezeichnet die geometrische Strecke selbst (das Objekt/die Linie), während die Schreibweise mit Überstrich die Länge dieser Strecke angibt (z. B. Länge = 5 cm).",
+            "key_points": [
+              "Strahl hat keinen Endpunkt / ist unendlich lang",
+              "Nur Strecken haben eine messbare Länge",
+              "AB = die Strecke selbst, Überstrich = Länge der Strecke (mit Maßzahl und Einheit)"
+            ]
+          },
+          "hint": "Vergleiche die Definitionen von Strecke und Strahl und überlege, wann man ein Gleichheitszeichen mit einer Maßzahl (z. B. = 5 cm) verwenden darf.",
+          "explanation": "Lehrkräfte achten bei Begründungen auf exakte Fachbegriffe (Anfangspunkt, Endpunkt, unendlich lang) und die saubere Unterscheidung zwischen geometrischem Objekt und dessen Länge.",
+          "points": 3,
+          "difficulty": 3,
+          "sort_order": 8,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 62,
+          "test_id": 4,
+          "qtype": "multi_select",
+          "topic": "Rechteck und Quadrat",
+          "prompt": "Welche Aussagen über Rechteck und Quadrat treffen zu?",
+          "data": {
+            "options": [
+              "Jedes Quadrat ist ein besonderes Rechteck.",
+              "In jedem Rechteck sind die Diagonalen gleich lang und halbieren einander.",
+              "In jedem Rechteck stehen die Diagonalen normal aufeinander.",
+              "Jedes Rechteck ist gleichzeitig ein Quadrat."
+            ],
+            "correct_indices": [
+              0,
+              1
+            ]
+          },
+          "hint": "Es sind 2 Aussagen richtig. Überlege, welche besonderen Eigenschaften nur das Quadrat zusätzlich zum Rechteck hat.",
+          "explanation": "Das Quadrat besitzt alle Eigenschaften eines Rechtecks (4 rechte Winkel, gegenüberliegende Seiten parallel und gleich lang, gleich lange sich halbierende Diagonalen) und zusätzlich vier gleich lange Seiten sowie aufeinander normal stehende Diagonalen.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 9,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 63,
+          "test_id": 4,
+          "qtype": "ordering",
+          "topic": "Rechteck und Quadrat – Konstruktion",
+          "prompt": "Bringe die Schritte zur Konstruktion eines Quadrats mit gegebener Diagonale d in die richtige Reihenfolge:",
+          "data": {
+            "items": [
+              "Zeichne die erste Diagonale mit der Länge d und markiere genau in der Mitte ihren Mittelpunkt M.",
+              "Konstruiere durch den Mittelpunkt M eine Normale zur ersten Diagonale.",
+              "Trage auf dieser Normalen von M aus in beide Richtungen jeweils die halbe Diagonale (d : 2) ab.",
+              "Verbinde die vier äußeren Endpunkte der beiden Diagonalen zu einem Quadrat und beschrifte die Eckpunkte A, B, C, D gegen den Uhrzeigersinn."
+            ]
+          },
+          "hint": "Nutze die Eigenschaft, dass die Diagonalen im Quadrat gleich lang sind, einander halbieren und normal aufeinander stehen.",
+          "explanation": "Weil die Diagonalen im Quadrat gleich lang sind, einander halbieren und im rechten Winkel aufeinander stehen, entsteht durch das Abtragen von jeweils d : 2 auf zwei normalen Geraden exakt das gesuchte Quadrat.",
+          "points": 2,
+          "difficulty": 3,
+          "sort_order": 10,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 64,
+          "test_id": 4,
+          "qtype": "matching",
+          "topic": "Winkelarten",
+          "prompt": "Ordne jede Winkelart der passenden Größenangabe zu:",
+          "data": {
+            "pairs": [
+              {
+                "left": "spitzer Winkel",
+                "right": "0° < α < 90°"
+              },
+              {
+                "left": "stumpfer Winkel",
+                "right": "90° < α < 180°"
+              },
+              {
+                "left": "gestreckter Winkel",
+                "right": "α = 180°"
+              },
+              {
+                "left": "erhabener Winkel",
+                "right": "180° < α < 360°"
+              }
+            ]
+          },
+          "hint": "Orientiere dich an den besonderen Winkeln: rechter Winkel = 90°, gestreckter Winkel = 180°, voller Winkel = 360°.",
+          "explanation": "Die sechs Winkelarten sind: spitz (< 90°), recht (= 90°), stumpf (90° bis 180°), gestreckt (= 180°), erhaben (180° bis 360°) und voll (= 360°).",
+          "points": 2,
+          "difficulty": 1,
+          "sort_order": 11,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 65,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Winkel an der Uhr",
+          "prompt": "Wie groß ist der kleinere Winkel, den Stunden- und Minutenzeiger einer analogen Uhr um genau 5:00 Uhr einschließen?",
+          "data": {
+            "accepted_answers": [
+              "150°",
+              "150",
+              "150 Grad"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Winkel in Grad …"
+          },
+          "hint": "Ein voller Kreis hat 360° und ist auf der Uhr in 12 Stunden unterteilt. Wie viel Grad entspricht eine Stunde?",
+          "explanation": "360° : 12 = 30° pro Stunde. Um 5:00 Uhr liegen 5 Stunden zwischen den Zeigern: 5 · 30° = 150°. (Der größere Gegenwinkel beträgt 360° - 150° = 210°.)",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 12,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 66,
+          "test_id": 4,
+          "qtype": "ordering",
+          "topic": "Winkel messen",
+          "prompt": "Bringe die Schritte zum Messen eines Winkels (kleiner als 180°) mit dem Geodreieck in die richtige Reihenfolge:",
+          "data": {
+            "items": [
+              "Lege den Nullpunkt des Geodreiecks genau auf den Scheitel S des Winkels.",
+              "Drehe das Geodreieck so, dass die Zeichenkante genau auf einem der beiden Schenkel liegt.",
+              "Prüfe durch Hinsehen, ob der Winkel spitz (< 90°) oder stumpf (> 90°) ist.",
+              "Lies am anderen Schenkel den passenden Wert (kleinerer Wert bei spitzem, größerer Wert bei stumpfem Winkel) auf der richtigen Skala ab."
+            ]
+          },
+          "hint": "Zuerst wird das Geodreieck exakt angelegt, bevor man die richtige der beiden Skalen auswählt.",
+          "explanation": "Wer vor dem Ablesen prüft, ob der Winkel spitz oder stumpf ist, vermeidet den häufigsten Messfehler – das Verwechseln der inneren und äußeren Skala am Geodreieck.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 13,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 67,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Erhabene Winkel konstruieren",
+          "prompt": "Du möchtest den erhabenen Winkel α = 235° mithilfe der 360°-Ergänzungsmethode konstruieren. Wie groß ist der Gegenwinkel, den du dazu mit dem Geodreieck abmessen musst?",
+          "data": {
+            "accepted_answers": [
+              "125°",
+              "125",
+              "125 Grad"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Gegenwinkel in Grad …"
+          },
+          "hint": "Ein voller Winkel hat 360°. Ziehe den gegebenen erhabenen Winkel von 360° ab.",
+          "explanation": "360° - 235° = 125°. Du konstruierst den 125°-Winkel und markierst anschließend den äußeren (erhabenen) Winkelbogen als α = 235°.",
+          "points": 2,
+          "difficulty": 3,
+          "sort_order": 14,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 68,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Konzentrische Kreise",
+          "prompt": "Zwei konzentrische Kreise haben den Radius r1 = 45 mm und den Durchmesser d2 = 76 mm. Wie groß ist der Abstand a zwischen den beiden Kreislinien in Millimetern?",
+          "data": {
+            "accepted_answers": [
+              "7",
+              "7 mm",
+              "7mm"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Abstand in mm …"
+          },
+          "hint": "Achtung: Beim zweiten Kreis ist der Durchmesser d2 gegeben! Berechne zuerst seinen Radius r2 = d2 : 2.",
+          "explanation": "Zuerst rechnet man d2 in den Radius um: r2 = 76 mm : 2 = 38 mm. Der Abstand zwischen den konzentrischen Kreislinien ist die Differenz der Radien: a = 45 mm - 38 mm = 7 mm.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 15,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 69,
+          "test_id": 4,
+          "qtype": "cloze",
+          "topic": "Kreis und Kreisteile",
+          "prompt": "Ergänze die Fachbegriffe zu Kreissektor und Kreissegment:",
+          "data": {
+            "template": "Ein Kreissektor (Tortenstück) wird von einem Kreisbogen und zwei {{Radien}} begrenzt. Ein Kreissegment wird von einem Kreisbogen und einer {{Sehne}} begrenzt. Die längste Sehne im Kreis ist der {{Durchmesser}}.",
+            "case_sensitive": false
+          },
+          "hint": "Denke an die Linien, die ein Tortenstück bzw. eine abgeschnittene Brotscheibe begrenzen.",
+          "explanation": "Kreissektor = Kreisbogen + 2 Radien (mit Zentriwinkel in M). Kreissegment = Kreisbogen + Sehne. Der Durchmesser geht durch M und ist die längste Sehne.",
+          "points": 2,
+          "difficulty": 1,
+          "sort_order": 16,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 70,
+          "test_id": 4,
+          "qtype": "multiple_choice",
+          "topic": "Kreis – Lage von Punkten",
+          "prompt": "Ein Kreis k mit Mittelpunkt M hat den Durchmesser d = 12 cm. Ein Punkt P hat vom Mittelpunkt den Abstand 7 cm. Welche Aussage ist richtig?",
+          "data": {
+            "options": [
+              "P liegt außerhalb des Kreises (P ∉ k).",
+              "P liegt innerhalb des Kreises (P ∉ k).",
+              "P liegt genau auf der Kreislinie (P ∈ k).",
+              "P ist der Mittelpunkt des Kreises."
+            ],
+            "correct_index": 0
+          },
+          "hint": "Berechne zuerst den Radius r aus dem Durchmesser d = 12 cm und vergleiche ihn mit dem Abstand 7 cm.",
+          "explanation": "Der Radius beträgt r = 12 cm : 2 = 6 cm. Da der Abstand 7 cm größer als der Radius 6 cm ist, liegt P außerhalb des Kreises und somit nicht auf der Kreislinie (P ∉ k).",
+          "points": 2,
+          "difficulty": 3,
+          "sort_order": 17,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 71,
+          "test_id": 4,
+          "qtype": "multiple_choice",
+          "topic": "Lage zwischen Kreis und Gerade",
+          "prompt": "Ein Kreis mit Mittelpunkt M hat den Durchmesser d = 10 cm. Eine Gerade g hat vom Mittelpunkt M den Normalabstand d(M, g) = 5 cm. Wie nennt man die Gerade g in dieser Lage?",
+          "data": {
+            "options": [
+              "Tangente",
+              "Sekante",
+              "Passante",
+              "Sehne"
+            ],
+            "correct_index": 0
+          },
+          "hint": "Vergleiche den Normalabstand d(M, g) mit dem Radius r des Kreises (nicht mit dem Durchmesser!).",
+          "explanation": "Der Radius ist r = d : 2 = 5 cm. Da der Normalabstand d(M, g) = 5 cm genau gleich dem Radius r ist, berührt die Gerade den Kreis in einem Punkt – sie ist eine Tangente.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 18,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 72,
+          "test_id": 4,
+          "qtype": "flashcard",
+          "topic": "Tangente konstruieren und begründen",
+          "prompt": "Schularbeits-Aufgabe: 1) Beschreibe schrittweise, wie du eine Tangente t an einen Kreis k (Mittelpunkt M, Radius r) konstruierst. 2) Begründe, warum der Normalabstand d(M, t) genau gleich dem Radius r ist.",
+          "data": {
+            "model_answer": "1) Konstruktion: Zuerst den Kreis mit Mittelpunkt M und Radius r zeichnen. Dann einen beliebigen Radius von M zu einem Berührpunkt T auf der Kreislinie einzeichnen. Schließlich mit dem Geodreieck eine Normale t auf diesen Radius genau durch den Punkt T konstruieren und t, T sowie den rechten Winkel kennzeichnen. 2) Begründung: Der Normalabstand eines Punktes M zu einer Geraden t ist die Länge der Normalstrecke von M auf t. Da die Tangente im Berührpunkt T immer normal auf den Radius MT steht (t ⊥ MT), ist der Radius selbst diese Normalstrecke – daher gilt d(M, t) = r.",
+            "key_points": [
+              "Kreis zeichnen und Radius bis Berührpunkt T einzeichnen",
+              "Normale auf den Radius durch Punkt T konstruieren und rechten Winkel markieren",
+              "Begründung über t ⊥ MT: Radius MT ist die Normalstrecke von M zu t, also d(M, t) = r"
+            ]
+          },
+          "hint": "Denke an den wichtigsten Merksatz zur Tangente: In welchem Winkel steht sie immer zum Radius im Berührpunkt T?",
+          "explanation": "Bei Schularbeiten gibt es volle Punkte für die exakte Konstruktionsreihenfolge (inkl. rechtem Winkel und Berührpunkt T) und die klare Verknüpfung von 'Tangente steht normal auf den Radius' mit der Definition des Normalabstands.",
+          "points": 3,
+          "difficulty": 3,
+          "sort_order": 19,
+          "updated_at": "2026-12-18T16:06:33+01:00"
+        },
+        {
+          "id": 73,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Variable, Terme und Gleichungen",
+          "prompt": "Übersetze in einen mathematischen Term: „Eine unbekannte Zahl x wird um 9 vermindert.“",
+          "data": {
+            "accepted_answers": [
+              "x - 9",
+              "x-9"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Term eingeben (z. B. x + 3) …"
+          },
+          "hint": "„Vermindern“ bedeutet subtrahieren (minus rechnen). Achte auf die Reihenfolge!",
+          "explanation": "Wird eine Zahl x um 9 vermindert, zieht man 9 von x ab: x - 9. Bei der Subtraktion darf man die Reihenfolge nicht vertauschen.",
+          "points": 1,
+          "difficulty": 1,
+          "sort_order": 20,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 74,
+          "test_id": 4,
+          "qtype": "matching",
+          "topic": "Variable, Terme und Gleichungen",
+          "prompt": "Ordne jede Formulierung aus der Alltagssprache dem passenden mathematischen Term zu:",
+          "data": {
+            "pairs": [
+              {
+                "left": "Eine Zahl z um 5 erhöhen",
+                "right": "z + 5"
+              },
+              {
+                "left": "Eine Zahl z um 5 vermindern",
+                "right": "z - 5"
+              },
+              {
+                "left": "5 um eine Zahl z vermindern",
+                "right": "5 - z"
+              },
+              {
+                "left": "Eine Zahl z zu 12 addieren",
+                "right": "12 + z"
+              }
+            ]
+          },
+          "hint": "Lies bei „vermindern“ genau, wovon abgezogen wird: „z um 5 vermindern“ ist etwas anderes als „5 um z vermindern“.",
+          "explanation": "„Erhöhen / vermehren / addieren“ bedeutet +, „vermindern / verringern / subtrahieren“ bedeutet -. Bei der Subtraktion ist die Reihenfolge entscheidend.",
+          "points": 2,
+          "difficulty": 1,
+          "sort_order": 21,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 75,
+          "test_id": 4,
+          "qtype": "multiple_choice",
+          "topic": "Terme interpretieren",
+          "prompt": "Sara verbringt in einer Woche insgesamt 5 Stunden mit Hausübungen. Davon braucht sie m Stunden für Mathematik und d Stunden für Deutsch. Was beschreibt der Term 5 - (m + d)?",
+          "data": {
+            "options": [
+              "Die Stunden für Hausübungen in den restlichen Fächern",
+              "Die gesamte Zeit für Mathematik- und Deutsch-Hausübungen",
+              "Um wie viele Stunden Mathematik länger dauert als Deutsch",
+              "Die gesamte Hausübungszeit ohne die Wochenendtage"
+            ],
+            "correct_index": 0
+          },
+          "hint": "Überlege zuerst, was (m + d) bedeutet, und was übrig bleibt, wenn man diesen Teil von 5 abzieht.",
+          "explanation": "m + d ist die gemeinsame Zeit für Mathematik und Deutsch. Zieht man diese von den 5 Gesamtstunden ab, erhält man die Zeit für alle übrigen Fächer.",
+          "points": 1,
+          "difficulty": 2,
+          "sort_order": 22,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 76,
+          "test_id": 4,
+          "qtype": "multiple_choice",
+          "topic": "Gleichungen interpretieren",
+          "prompt": "In der 1A gibt es m Mädchen und b Burschen. Es gilt die Gleichung m = b + 4. Welche Aussage beschreibt diese Gleichung richtig?",
+          "data": {
+            "options": [
+              "Es gibt 4 Mädchen mehr als Burschen.",
+              "Es gibt 4 Burschen mehr als Mädchen.",
+              "In der Klasse sind insgesamt 4 Kinder.",
+              "Es gibt viermal so viele Mädchen wie Burschen."
+            ],
+            "correct_index": 0
+          },
+          "hint": "Setze zur Probe einfach eine Zahl für b ein, z. B. b = 10, und berechne m.",
+          "explanation": "Wenn man zur Anzahl der Burschen b noch 4 addiert, erhält man die Anzahl der Mädchen m. Daher gibt es 4 Mädchen mehr als Burschen.",
+          "points": 1,
+          "difficulty": 2,
+          "sort_order": 23,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 77,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Formeln anwenden",
+          "prompt": "Für Kräutersalz gilt die Formel g = s + k (g = Gesamtmasse des Kräutersalzes, s = Masse des Salzes, k = Masse der Kräuter). Berechne die Masse des Salzes s in Gramm, wenn g = 185 g und k = 65 g sind.",
+          "data": {
+            "accepted_answers": [
+              "120",
+              "120 g",
+              "120g"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Masse in g eingeben …"
+          },
+          "hint": "Setze die bekannten Werte in g = s + k ein: 185 = s + 65. Mit welcher Umkehroperation findest du s?",
+          "explanation": "Aus g = s + k folgt durch Umkehrung s = g - k. Einsetzen ergibt s = 185 - 65 = 120 g.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 24,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 78,
+          "test_id": 4,
+          "qtype": "multi_select",
+          "topic": "Formeln (Bruttopreis und Nettopreis)",
+          "prompt": "Beim Einkaufen gilt die Formel B = N + M (B = Bruttopreis, N = Nettopreis, M = Mehrwertsteuer). Welche Aussagen bzw. Formeln treffen ebenfalls zu?",
+          "data": {
+            "options": [
+              "N = B - M",
+              "M = B - N",
+              "B = N - M",
+              "Brutto ist das Ganze, Netto ist ein bestimmter Teil davon."
+            ],
+            "correct_indices": [
+              0,
+              1,
+              3
+            ]
+          },
+          "hint": "Es sind 3 Aussagen richtig. Überlege, welcher Wert am größten ist (das Ganze).",
+          "explanation": "Brutto ist immer das Ganze (B = N + M). Deshalb erhält man jeden Teil, indem man den anderen Teil vom Ganzen abzieht: N = B - M und M = B - N.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 25,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 79,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Formeln anwenden",
+          "prompt": "Die Gesamtkosten K eines Flugtickets setzen sich nach der Formel K = B + F + Z + T zusammen (B = Basispreis, F = Flughafengebühr, Z = Zuschlag, T = Treibstoffgebühr). Gegeben sind K = 248 €, B = 145 €, F = 42 € und T = 26 €. Berechne den Zuschlag Z in Euro.",
+          "data": {
+            "accepted_answers": [
+              "35",
+              "35 €",
+              "35€",
+              "35 Euro"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Betrag in € eingeben …"
+          },
+          "hint": "Addiere zuerst alle drei bekannten Teilbeträge (B + F + T) und ziehe die Summe von den Gesamtkosten K ab.",
+          "explanation": "Zuerst summiert man die bekannten Teile: 145 + 42 + 26 = 213 €. Der fehlende Zuschlag ist Z = 248 - 213 = 35 €.",
+          "points": 2,
+          "difficulty": 3,
+          "sort_order": 26,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 80,
+          "test_id": 4,
+          "qtype": "cloze",
+          "topic": "Variable, Gleichung und Formel",
+          "prompt": "Ergänze die fehlenden Fachbegriffe:",
+          "data": {
+            "template": "Eine {{Variable}} ist ein Platzhalter für eine unbekannte Zahl. Eine besondere Gleichung mit mehreren Variablen, die einen Zusammenhang zwischen Größen beschreibt, heißt {{Formel}}. Beim Gehalt ergibt sich der Bruttolohn aus dem {{Nettolohn}} plus der {{Steuer|Steuern}}.",
+            "case_sensitive": false
+          },
+          "hint": "Denke an die Begriffe aus Kapitel 2.6 (Bruttolohn, Nettolohn, Steuer).",
+          "explanation": "Eine Formel ist eine besondere Gleichung mit mehreren Variablen. Beim Lohn gilt: Bruttolohn = Nettolohn + Steuer.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 27,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 81,
+          "test_id": 4,
+          "qtype": "flashcard",
+          "topic": "Formeln aufstellen und anwenden",
+          "prompt": "Schularbeits-Aufgabe: Ein verpacktes Möbelstück hat die Gesamtmasse G. Das Möbelstück allein hat die Masse M, die Verpackung die Masse V. 1) Stelle eine Formel für die Masse der Verpackung V auf. 2) Berechne V für G = 24 kg und M = 21,5 kg. 3) Ordne den drei Größen G, M und V die Begriffe Brutto, Netto und Tara zu.",
+          "data": {
+            "model_answer": "1) Formel: V = G - M (da G = M + V).\n2) Berechnung: V = 24 - 21,5 = 2,5 kg.\n3) Zuordnung: G = Bruttogewicht (das Ganze), M = Nettogewicht (Inhalt/Möbelstück), V = Tara (Verpackung).",
+            "key_points": [
+              "Korrekte Formel V = G - M ohne Einheiten notiert",
+              "Richtiges Ergebnis V = 2,5 kg mit Rechenweg",
+              "Richtige Zuordnung: G = Brutto, M = Netto, V = Tara"
+            ]
+          },
+          "hint": "Überlege zuerst, welche Größe das Ganze ist und welche die beiden Teile sind.",
+          "explanation": "Bei Schularbeiten wird auf saubere Formelschreibweise (ohne Einheiten in der Formel), korrektes Einsetzen und das richtige Zuordnen der Fachbegriffe (Brutto = Gesamt, Netto = Inhalt, Tara = Verpackung) geachtet.",
+          "points": 3,
+          "difficulty": 3,
+          "sort_order": 28,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 82,
+          "test_id": 4,
+          "qtype": "matching",
+          "topic": "Rechnen mit der Zeit",
+          "prompt": "Ordne die Begriffe und Umrechnungen rund um das Rechnen mit der Zeit richtig zu:",
+          "data": {
+            "pairs": [
+              {
+                "left": "1 d (Tag)",
+                "right": "24 h"
+              },
+              {
+                "left": "1 h (Stunde)",
+                "right": "60 min"
+              },
+              {
+                "left": "Zeitpunkt (z. B. 10:50 Uhr)",
+                "right": "gibt an, wann etwas passiert (Punkt am Zeitstrahl)"
+              },
+              {
+                "left": "Zeitdauer (z. B. 1 h 40 min)",
+                "right": "gibt an, wie lange etwas dauert (Pfeil am Zeitstrahl)"
+              }
+            ]
+          },
+          "hint": "Ein Zeitpunkt lässt sich auf der Uhr ablesen, eine Zeitdauer mit einer Stoppuhr messen.",
+          "explanation": "Es gilt 1 d = 24 h, 1 h = 60 min und 1 min = 60 s. Am Zeitstrahl werden Zeitpunkte als Punkte und Zeitdauern als Pfeile dargestellt.",
+          "points": 2,
+          "difficulty": 1,
+          "sort_order": 29,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 83,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Rechnen mit der Zeit",
+          "prompt": "Schreibe die Zeitdauer 145 s mehrnamig in Minuten und Sekunden (z. B. „1 min 15 s“).",
+          "data": {
+            "accepted_answers": [
+              "2 min 25 s",
+              "2min 25s",
+              "2 min 25s"
+            ],
+            "case_sensitive": false,
+            "placeholder": "z. B. 2 min 10 s …"
+          },
+          "hint": "Wie oft passen 60 Sekunden (1 Minute) in 145 Sekunden? Wie viele Sekunden bleiben als Rest?",
+          "explanation": "145 s = 60 s + 60 s + 25 s = 2 min 25 s.",
+          "points": 1,
+          "difficulty": 1,
+          "sort_order": 30,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 84,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Rechnen mit der Zeit",
+          "prompt": "Schreibe die Zeitdauer 76 h mehrnamig in Tagen und Stunden (z. B. „2 d 5 h“).",
+          "data": {
+            "accepted_answers": [
+              "3 d 4 h",
+              "3d 4h",
+              "3 d 4h"
+            ],
+            "case_sensitive": false,
+            "placeholder": "z. B. 3 d 2 h …"
+          },
+          "hint": "Ein Tag hat 24 Stunden. Überlege, wie viel 3 · 24 ergibt.",
+          "explanation": "Da 1 d = 24 h ist, gilt 76 h = 24 h + 24 h + 24 h + 4 h = 72 h + 4 h = 3 d 4 h.",
+          "points": 1,
+          "difficulty": 1,
+          "sort_order": 31,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 85,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Rechnen mit der Zeit",
+          "prompt": "Gib die Zeitdauer 90 min als Dezimalzahl in Stunden (h) an.",
+          "data": {
+            "accepted_answers": [
+              "1,5",
+              "1,5 h",
+              "1,5h"
+            ],
+            "case_sensitive": false,
+            "placeholder": "z. B. 1,5 h …"
+          },
+          "hint": "Zerlege 90 min in 60 min (1 ganze Stunde) und den Rest. Welcher Bruchteil einer Stunde sind 30 min?",
+          "explanation": "90 min = 60 min + 30 min = 1 h + eine halbe Stunde = 1,5 h (nicht 1,3 h!).",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 32,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 86,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Rechnen mit der Zeit",
+          "prompt": "Ein Konzert dauert 2 h 40 min und endet um 21:15 Uhr. Um wie viel Uhr hat das Konzert begonnen? (Format: HH:MM)",
+          "data": {
+            "accepted_answers": [
+              "18:35",
+              "18:35 Uhr"
+            ],
+            "case_sensitive": false,
+            "placeholder": "z. B. 18:30 …"
+          },
+          "hint": "Rechne schrittweise rückwärts bis zur vollen Stunde: zuerst von 21:15 Uhr 15 min zurück auf 21:00 Uhr, dann den Rest von 2 h 25 min abziehen.",
+          "explanation": "Von 21:15 Uhr 15 min zurück ergibt 21:00 Uhr (es bleiben 2 h 25 min). 2 h zurück ergibt 19:00 Uhr; weitere 25 min zurück ergeben 18:35 Uhr.",
+          "points": 2,
+          "difficulty": 3,
+          "sort_order": 33,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 87,
+          "test_id": 4,
+          "qtype": "ordering",
+          "topic": "Rechnen mit der Zeit",
+          "prompt": "Bringe die Rechenschritte zum Berechnen der Zeitdauer von 09:08 Uhr bis 14:40 Uhr am Zeitstrahl in die richtige Reihenfolge:",
+          "data": {
+            "items": [
+              "Bis zur nächsten vollen Stunde rechnen: von 09:08 Uhr bis 10:00 Uhr sind es 52 min.",
+              "Die vollen Stunden zählen: von 10:00 Uhr bis 14:00 Uhr sind es 4 h.",
+              "Die restlichen Minuten ablesen: von 14:00 Uhr bis 14:40 Uhr sind es 40 min.",
+              "Alle Teile addieren und umwandeln: 4 h + 52 min + 40 min = 4 h 92 min = 5 h 32 min."
+            ]
+          },
+          "hint": "Die Zeitstrahl-Strategie startet immer damit, auf die nächste volle Stunde aufzufüllen.",
+          "explanation": "Am Zeitstrahl rechnet man immer über volle Stunden: zuerst zur nächsten vollen Stunde, dann volle Stunden weiter, dann die Restminuten und zum Schluss alles zusammenzählen.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 34,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 88,
+          "test_id": 4,
+          "qtype": "flashcard",
+          "topic": "Rechnen mit der Zeit – Fahrpläne",
+          "prompt": "Schularbeits-Aufgabe: Ein Zug der Mariazellerbahn fährt um 08:17 Uhr in St. Pölten ab. Bei der Station Rabenstein steht im Fahrplan ein senkrechter Strich (|). In Mariazell kommt der Zug um 10:35 Uhr an. 1) Was bedeutet der Strich (|) im Fahrplan? 2) Berechne die Fahrtdauer schrittweise über volle Stunden. 3) Warum braucht ein Schiff auf einem Fluss stromaufwärts meist länger als stromabwärts?",
+          "data": {
+            "model_answer": "1) Der Strich (|) bedeutet, dass der Zug an dieser Station nicht hält (er fährt durch).\n2) 08:17 bis 09:00 Uhr = 43 min; 09:00 bis 10:00 Uhr = 1 h; 10:00 bis 10:35 Uhr = 35 min. Summe: 1 h + 43 min + 35 min = 1 h 78 min = 2 h 18 min.\n3) Stromaufwärts fährt das Schiff gegen die Strömung des Flusses und ist dadurch langsamer; stromabwärts hilft die Strömung mit.",
+            "key_points": [
+              "Strich im Fahrplan richtig als Durchfahrt (kein Halt) gedeutet",
+              "Rechenweg über volle Stunden mit korrektem Ergebnis 2 h 18 min",
+              "Einfluss der Strömung (gegen vs. mit der Strömung) verständlich erklärt"
+            ]
+          },
+          "hint": "Denke beim Umwandeln der Minuten daran, 60 min in 1 h umzurechnen (78 min = 1 h 18 min).",
+          "explanation": "Bei Fahrplanaufgaben sind saubere Zwischenschritte über volle Stunden und das richtige Deuten von Fahrplansymbolen (| = kein Halt) besonders wichtig.",
+          "points": 3,
+          "difficulty": 3,
+          "sort_order": 35,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 89,
+          "test_id": 4,
+          "qtype": "cloze",
+          "topic": "Strecke, Strahl, Gerade",
+          "prompt": "Ergänze die Fachbegriffe zu den drei Arten gerader Linien:",
+          "data": {
+            "template": "Eine {{Strecke}} hat einen Anfangspunkt und einen Endpunkt und ist die kürzeste Verbindung zwischen zwei Punkten. Ein {{Strahl}} hat einen Anfangspunkt, aber keinen Endpunkt. Eine {{Gerade}} hat weder Anfangs- noch Endpunkt und ist unendlich lang. Punkte beschriftet man immer mit {{Großbuchstaben}}.",
+            "case_sensitive": false
+          },
+          "hint": "Merke dir: Nur eine der drei Linienarten ist endlich lang und kann abgemessen werden.",
+          "explanation": "Strecke = 2 Endpunkte (messbar), Strahl = 1 Anfangspunkt (unendlich), Gerade = keine Endpunkte (unendlich). Punkte tragen Großbuchstaben (A, B, C), Linien Kleinbuchstaben (a, b, g).",
+          "points": 2,
+          "difficulty": 1,
+          "sort_order": 36,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 90,
+          "test_id": 4,
+          "qtype": "multiple_choice",
+          "topic": "Strecke, Strahl, Gerade – Symbolik",
+          "prompt": "Welche Schreibweise drückt mathematisch korrekt aus, dass der Abstand zwischen den Punkten A und B (also die Länge der Strecke AB) genau 6 cm beträgt?",
+          "data": {
+            "options": [
+              "d(A, B) = 6 cm",
+              "AB = 6 cm",
+              "A ∩ B = 6 cm",
+              "AB ∥ 6 cm"
+            ],
+            "correct_index": 0
+          },
+          "hint": "Achtung auf die bekannte Schreibweisen-Falle: „AB“ allein (ohne Überstrich) bezeichnet nur die geometrische Strecke selbst, nicht ihre Länge!",
+          "explanation": "AB bezeichnet die Strecke selbst; für ihre Länge schreibt man entweder AB mit Überstrich oder den Abstand d(A, B) = 6 cm.",
+          "points": 1,
+          "difficulty": 1,
+          "sort_order": 37,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 91,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Strecke und Streckenzug",
+          "prompt": "Ein Streckenzug ABCD setzt sich aus drei Teilstrecken mit den Längen d(A, B) = 35 mm, d(B, C) = 48 mm und d(C, D) = 27 mm zusammen. Wie lang ist der gesamte Streckenzug (in mm)?",
+          "data": {
+            "accepted_answers": [
+              "110",
+              "110 mm",
+              "110mm"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Gesamtlänge in mm …"
+          },
+          "hint": "Addiere alle drei Teilstrecken zusammen.",
+          "explanation": "Die Gesamtlänge eines Streckenzugs ist die Summe seiner Teilstrecken: 35 mm + 48 mm + 27 mm = 110 mm.",
+          "points": 1,
+          "difficulty": 1,
+          "sort_order": 38,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 92,
+          "test_id": 4,
+          "qtype": "multiple_choice",
+          "topic": "Parallele und normale Geraden",
+          "prompt": "Zwei verschiedene Geraden a und b stehen beide normal auf dieselbe Gerade g (also a ⊥ g und b ⊥ g). Wie liegen a und b zueinander?",
+          "data": {
+            "options": [
+              "a ∥ b (sie sind zueinander parallel)",
+              "a ⊥ b (sie stehen aufeinander normal)",
+              "a und b schneiden einander im Punkt g",
+              "Man kann ihre Lage nicht bestimmen"
+            ],
+            "correct_index": 0
+          },
+          "hint": "Stelle dir eine waagrechte Gerade g vor und zwei senkrechte Geraden, die beide im 90°-Winkel darauf stehen.",
+          "explanation": "Merksatz: Zwei Normale auf dieselbe Gerade sind immer zueinander parallel (aus a ⊥ g und b ⊥ g folgt a ∥ b).",
+          "points": 1,
+          "difficulty": 2,
+          "sort_order": 39,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 93,
+          "test_id": 4,
+          "qtype": "multiple_choice",
+          "topic": "Parallele und normale Geraden",
+          "prompt": "Für vier Geraden a, b, c und d gilt: a ∥ b, b ⊥ c und c ∥ d. Welche Lagebeziehung gilt sicher zwischen den Geraden a und d?",
+          "data": {
+            "options": [
+              "a ⊥ d (sie stehen normal aufeinander)",
+              "a ∥ d (sie sind parallel)",
+              "a und d haben keinen Schnittpunkt",
+              "a und d fallen zusammen"
+            ],
+            "correct_index": 0
+          },
+          "hint": "Gehe schrittweise vor: Wie liegen zuerst a und c zueinander? Und wenn c ∥ d ist, wie liegt dann a zu d?",
+          "explanation": "Aus a ∥ b und b ⊥ c folgt a ⊥ c (eine Parallele und eine Normale zu derselben Geraden stehen aufeinander normal). Da c ∥ d ist, steht a auch auf d normal: a ⊥ d.",
+          "points": 2,
+          "difficulty": 3,
+          "sort_order": 40,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 94,
+          "test_id": 4,
+          "qtype": "ordering",
+          "topic": "Parallele Geraden konstruieren",
+          "prompt": "Bringe die Schritte zur Konstruktion einer parallelen Geraden zu g durch einen Punkt S mithilfe von Geodreieck und Lineal („Schiene“) in die richtige Reihenfolge:",
+          "data": {
+            "items": [
+              "Die Zeichenkante des Geodreiecks genau an die gegebene Gerade g anlegen.",
+              "Ein Lineal (oder zweites Dreieck) als „Schiene“ fest an eine Seitenkante des Geodreiecks anlegen.",
+              "Das Lineal festhalten und das Geodreieck entlang der Schiene verschieben, bis S auf der Zeichenkante liegt.",
+              "Die parallele Gerade durch S entlang der Zeichenkante zeichnen und beschriften."
+            ]
+          },
+          "hint": "Zuerst musst du die Richtung der Geraden g mit dem Geodreieck aufnehmen, bevor du die Schiene anlegst.",
+          "explanation": "Mit der Schienen-Methode kann man auch weit entfernte Parallelen exakt verschieben, ohne dass das Geodreieck verrutscht.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 41,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 95,
+          "test_id": 4,
+          "qtype": "cloze",
+          "topic": "Lage von Punkten und Normalabstand",
+          "prompt": "Ergänze die Lücken zur Lage eines Punktes und zum Normalabstand:",
+          "data": {
+            "template": "Liegt ein Punkt P auf der Geraden g, schreibt man P ∈ g und liest: „P ist {{Element}} von g“. Der kürzeste Abstand eines Punktes P von einer Geraden g heißt {{Normalabstand}} und wird mit d(P, g) bezeichnet. Beim Messen legt man den {{Mittelstrich|Nulllinie|Mittellinie}} des Geodreiecks genau auf die Gerade g.",
+            "case_sensitive": false
+          },
+          "hint": "Das Zeichen ∈ kommt aus der Mengenlehre. Beim Messen muss die Zeichenkante im rechten Winkel auf g stehen.",
+          "explanation": "P ∈ g bedeutet „P ist Element von g“ (P liegt auf g), P ∉ g bedeutet „P liegt nicht auf g“. Der Normalabstand d(P, g) wird im rechten Winkel mit der Nulllinie (Mittelstrich) auf g gemessen.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 42,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 96,
+          "test_id": 4,
+          "qtype": "multi_select",
+          "topic": "Schnittpunkte von Geraden",
+          "prompt": "Wie viele verschiedene Schnittpunkte können drei verschiedene Geraden in einer Ebene insgesamt haben? Wähle alle möglichen Anzahlen aus!",
+          "data": {
+            "options": [
+              "0 Schnittpunkte (alle drei Geraden sind parallel)",
+              "2 Schnittpunkte (zwei Geraden sind parallel, die dritte schneidet beide)",
+              "3 Schnittpunkte (keine sind parallel und sie schneiden sich paarweise in verschiedenen Punkten)",
+              "4 Schnittpunkte (alle drei schneiden einander mehrfach)"
+            ],
+            "correct_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          "hint": "Es sind 3 Antworten richtig. Überlege, wie oft sich zwei verschiedene Geraden höchstens schneiden können.",
+          "explanation": "Drei verschiedene Geraden können 0, 1 (alle durch einen Punkt), 2 oder höchstens 3 Schnittpunkte haben. Zwei verschiedene Geraden schneiden sich nie öfter als einmal.",
+          "points": 2,
+          "difficulty": 3,
+          "sort_order": 43,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 97,
+          "test_id": 4,
+          "qtype": "flashcard",
+          "topic": "Parallele Geraden und Normalabstand",
+          "prompt": "Schularbeits-Aufgabe – Begründe kurz und genau: 1) Zwei gezeichnete Geraden g und h haben auf deinem Heftblatt keinen sichtbaren Schnittpunkt. Warum kannst du daraus noch nicht sicher schließen, dass g ∥ h gilt? 2) Warum kann man nur zwischen parallelen Geraden einen einheitlichen Abstand d(g, h) angeben, zwischen schneidenden Geraden aber nicht?",
+          "data": {
+            "model_answer": "1) Eine Gerade ist unendlich lang. Auch wenn auf dem Heftblatt nur ein Ausschnitt gezeichnet ist, können die Geraden schief zueinander liegen und einander erst außerhalb des Blatts schneiden, wenn man sie verlängert.\n2) Parallele Geraden haben überall genau denselben Normalabstand. Schneidende Geraden nähern sich bis zum Schnittpunkt (Abstand 0) an und entfernen sich dahinter immer weiter voneinander – ihr Abstand ändert sich also ständig.",
+            "key_points": [
+              "Unendliche Länge von Geraden erwähnt (Schnittpunkt kann außerhalb des Ausschnitts liegen)",
+              "Parallele Geraden haben überall gleichen Normalabstand",
+              "Bei schneidenden Geraden ändert sich der Abstand (am Schnittpunkt ist er 0)"
+            ]
+          },
+          "hint": "Denke an die Definition einer Geraden (unendlich lang) und daran, wie sich der Abstand beim Schnittpunkt verhält.",
+          "explanation": "Gute mathematische Begründungen beziehen sich immer direkt auf die Definitionen: Geraden sind unendlich lang; Parallelität bedeutet überall gleicher Normalabstand.",
+          "points": 3,
+          "difficulty": 3,
+          "sort_order": 44,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 98,
+          "test_id": 4,
+          "qtype": "cloze",
+          "topic": "Rechteck und Quadrat",
+          "prompt": "Ergänze die Fachbegriffe zur Beschriftung und zu den Eigenschaften eines Rechtecks:",
+          "data": {
+            "template": "Die Eckpunkte A, B, C, D eines Rechtecks beschriftet man {{gegen den Uhrzeigersinn}}. Die Größe eines Rechtecks wird durch die Länge a und die {{Breite}} b festgelegt. Die Verbindungsstrecken gegenüberliegender Eckpunkte AC und BD heißen {{Diagonalen}}. Im Rechteck sind sie gleich lang und {{halbieren}} einander.",
+            "case_sensitive": false
+          },
+          "hint": "In welcher Drehrichtung werden geometrische Figuren standardmäßig beschriftet? Was tun die Diagonalen im Schnittpunkt?",
+          "explanation": "Eckpunkte werden gegen den Uhrzeigersinn beschriftet (A, B, C, D). Die Diagonalen AC und BD sind im Rechteck gleich lang und halbieren einander.",
+          "points": 2,
+          "difficulty": 1,
+          "sort_order": 45,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 99,
+          "test_id": 4,
+          "qtype": "multiple_choice",
+          "topic": "Rechteck und Quadrat",
+          "prompt": "Welche Aussage beschreibt den Zusammenhang zwischen Rechteck und Quadrat richtig?",
+          "data": {
+            "options": [
+              "Jedes Quadrat ist ein besonderes Rechteck, aber nicht jedes Rechteck ist ein Quadrat.",
+              "Jedes Rechteck ist ein besonderes Quadrat, aber nicht jedes Quadrat ist ein Rechteck.",
+              "Ein Quadrat hat nur zwei rechte Winkel, ein Rechteck hat vier.",
+              "Rechteck und Quadrat haben keine gemeinsamen Eigenschaften."
+            ],
+            "correct_index": 0
+          },
+          "hint": "Prüfe, ob ein Quadrat alle Eigenschaften eines Rechtecks erfüllt – und ob das auch umgekehrt gilt.",
+          "explanation": "Ein Quadrat besitzt alle Eigenschaften eines Rechtecks (4 rechte Winkel, gegenüberliegende Seiten parallel und gleich lang) und zusätzlich 4 gleich lange Seiten sowie aufeinander normal stehende Diagonalen.",
+          "points": 1,
+          "difficulty": 1,
+          "sort_order": 46,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 100,
+          "test_id": 4,
+          "qtype": "matching",
+          "topic": "Rechteck und Quadrat",
+          "prompt": "Im Rechteck bzw. Quadrat ABCD (gegen den Uhrzeigersinn beschriftet) gelten bestimmte Lagebeziehungen. Ordne richtig zu:",
+          "data": {
+            "pairs": [
+              {
+                "left": "Seiten AB und CD",
+                "right": "parallel (AB ∥ CD) und gleich lang"
+              },
+              {
+                "left": "Seiten AB und BC",
+                "right": "stehen normal aufeinander (AB ⊥ BC)"
+              },
+              {
+                "left": "Seiten AD und BC",
+                "right": "parallel (AD ∥ BC) und gleich lang"
+              },
+              {
+                "left": "Diagonalen AC und BD im Quadrat",
+                "right": "gleich lang, halbieren einander und stehen normal aufeinander (AC ⊥ BD)"
+              }
+            ]
+          },
+          "hint": "Skizziere dir im Kopf ein Rechteck ABCD gegen den Uhrzeigersinn: A links unten, B rechts unten, C rechts oben, D links oben.",
+          "explanation": "Gegenüberliegende Seiten (AB und CD; AD und BC) sind parallel und gleich lang, angrenzende Seiten stehen normal aufeinander. Im Quadrat stehen zusätzlich die Diagonalen normal aufeinander.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 47,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 101,
+          "test_id": 4,
+          "qtype": "ordering",
+          "topic": "Rechteck und Quadrat – Konstruktion",
+          "prompt": "Bringe die Schritte zur Konstruktion eines Rechtecks ABCD mit gegebener Länge a und Breite b in die richtige Reihenfolge:",
+          "data": {
+            "items": [
+              "Die Strecke AB mit der Länge a zeichnen und die Eckpunkte A und B beschriften.",
+              "In den Eckpunkten A und B jeweils eine Normale auf die Strecke AB zeichnen.",
+              "Auf beiden Normalen die Breite b abtragen, um die Eckpunkte D und C zu erhalten.",
+              "Die Eckpunkte C und D verbinden und alle Seiten sowie die rechten Winkel beschriften."
+            ]
+          },
+          "hint": "Starte mit der Grundseite a, nutze dann die rechten Winkel in A und B.",
+          "explanation": "Ein Rechteck konstruiert man schrittweise: Länge a zeichnen → zwei Normale errichten → Breite b abtragen → schließen und vollständig beschriften.",
+          "points": 2,
+          "difficulty": 1,
+          "sort_order": 48,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 102,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Rechteck und Quadrat",
+          "prompt": "In einem Quadrat ABCD hat die Diagonale AC die Länge d = 84 mm. Die beiden Diagonalen schneiden einander im Mittelpunkt M. Wie lang ist die Strecke vom Mittelpunkt M zum Eckpunkt B (in mm)?",
+          "data": {
+            "accepted_answers": [
+              "42",
+              "42 mm",
+              "42mm"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Länge in mm …"
+          },
+          "hint": "Denke an zwei Eigenschaften der Diagonalen im Quadrat: Sie sind gleich lang und halbieren einander!",
+          "explanation": "Beide Diagonalen sind gleich lang (d = 84 mm) und halbieren einander im Mittelpunkt M. Daher beträgt der Abstand d(M, B) genau 84 : 2 = 42 mm.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 49,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 103,
+          "test_id": 4,
+          "qtype": "flashcard",
+          "topic": "Rechteck und Quadrat",
+          "prompt": "Schularbeits-Aufgabe: Vergleiche Rechteck und Quadrat genau! 1) Nenne drei Eigenschaften, die jedes Rechteck und jedes Quadrat gemeinsam haben. 2) Nenne zwei zusätzliche Eigenschaften, die nur das Quadrat (aber nicht jedes Rechteck) besitzt.",
+          "data": {
+            "model_answer": "1) Gemeinsame Eigenschaften (Auswahl):\n- Gegenüberliegende Seiten sind parallel und gleich lang.\n- Angrenzende Seiten stehen normal aufeinander (4 rechte Winkel).\n- Die Diagonalen sind gleich lang und halbieren einander.\n2) Zusätzliche Eigenschaften des Quadrats:\n- Alle vier Seiten sind gleich lang.\n- Die beiden Diagonalen stehen normal aufeinander (AC ⊥ BD).",
+            "key_points": [
+              "Drei gemeinsame Eigenschaften (Seiten parallel/gleich lang, 4 rechte Winkel, Diagonalen gleich lang & halbieren einander)",
+              "Alle vier Seiten gleich lang als Quadrat-Eigenschaft",
+              "Diagonalen stehen normal aufeinander als Quadrat-Eigenschaft"
+            ]
+          },
+          "hint": "Überlege jeweils, was für die Seiten, die Winkel und die Diagonalen gilt.",
+          "explanation": "Der entscheidende Unterschied beim Vergleich liegt bei den vier gleich langen Seiten und den normal aufeinander stehenden Diagonalen des Quadrats.",
+          "points": 3,
+          "difficulty": 3,
+          "sort_order": 50,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 104,
+          "test_id": 4,
+          "qtype": "cloze",
+          "topic": "Winkel – Begriffe",
+          "prompt": "Ergänze die wichtigsten Grundbegriffe zum Thema Winkel:",
+          "data": {
+            "template": "Ein Winkel wird von zwei Strahlen begrenzt, die man {{Winkelschenkel|Schenkel}} nennt. Ihr gemeinsamer Anfangspunkt S heißt {{Winkelscheitel|Scheitel}}. Die Einheit für das Winkelmaß ist {{Grad}} (°). Ein voller Kreis misst genau {{360}} Grad.",
+            "case_sensitive": false
+          },
+          "hint": "Ein Winkel besteht aus zwei Strahlen mit einem gemeinsamen Anfangspunkt.",
+          "explanation": "Die beiden Strahlen eines Winkels heißen Winkelschenkel, ihr gemeinsamer Anfangspunkt ist der Winkelscheitel S. Das Winkelmaß wird in Grad (°) angegeben; ein Vollkreis hat 360°.",
+          "points": 2,
+          "difficulty": 1,
+          "sort_order": 51,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 105,
+          "test_id": 4,
+          "qtype": "matching",
+          "topic": "Winkel – Griechische Buchstaben",
+          "prompt": "Winkel werden mit griechischen Kleinbuchstaben beschriftet. Ordne jedes Zeichen seinem richtigen Namen zu:",
+          "data": {
+            "pairs": [
+              {
+                "left": "α",
+                "right": "alpha"
+              },
+              {
+                "left": "γ",
+                "right": "gamma"
+              },
+              {
+                "left": "δ",
+                "right": "delta"
+              },
+              {
+                "left": "φ",
+                "right": "phi"
+              }
+            ]
+          },
+          "hint": "Merke dir die ersten vier griechischen Buchstaben: alpha, beta, gamma, delta – und φ für phi.",
+          "explanation": "Übliche Winkelnamen in der 1. Klasse sind α (alpha), β (beta), γ (gamma), δ (delta), ε (epsilon), λ (lambda), ρ (rho) und φ (phi). Verwechsle griechische Kleinbuchstaben nicht mit lateinischen Großbuchstaben!",
+          "points": 2,
+          "difficulty": 1,
+          "sort_order": 52,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 106,
+          "test_id": 4,
+          "qtype": "multiple_choice",
+          "topic": "Winkel – Schreibweisen",
+          "prompt": "Ein Winkel wird in der Punktschreibweise als ∡ABC angegeben. Welcher Punkt ist dabei immer der Winkelscheitel?",
+          "data": {
+            "options": [
+              "Punkt B (der mittlere Buchstabe)",
+              "Punkt A (der erste Buchstabe)",
+              "Punkt C (der letzte Buchstabe)",
+              "Jeder der drei Punkte kann der Scheitel sein"
+            ],
+            "correct_index": 0
+          },
+          "hint": "Fahre mit dem Finger gedanklich von A über B nach C – wo knickt der Weg ab?",
+          "explanation": "Bei der Punktschreibweise ∡ABC steht der Winkelscheitel immer in der Mitte (hier B). Die Schenkel sind die Strahlen BA und BC.",
+          "points": 1,
+          "difficulty": 1,
+          "sort_order": 53,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 107,
+          "test_id": 4,
+          "qtype": "multiple_choice",
+          "topic": "Winkelarten",
+          "prompt": "Ein Winkel hat die Größe β = 138°. Um welche Winkelart handelt es sich?",
+          "data": {
+            "options": [
+              "stumpfer Winkel",
+              "spitzer Winkel",
+              "erhabener Winkel",
+              "gestreckter Winkel"
+            ],
+            "correct_index": 0
+          },
+          "hint": "Vergleiche 138° mit den wichtigen Grenzen 90° und 180°.",
+          "explanation": "Alle Winkel zwischen 90° und 180° (90° < β < 180°) sind stumpfe Winkel.",
+          "points": 1,
+          "difficulty": 1,
+          "sort_order": 54,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 108,
+          "test_id": 4,
+          "qtype": "multi_select",
+          "topic": "Winkelarten",
+          "prompt": "Welche der folgenden Winkelgrößen gehören zu einem erhabenen Winkel?",
+          "data": {
+            "options": [
+              "195°",
+              "180°",
+              "320°",
+              "360°"
+            ],
+            "correct_indices": [
+              0,
+              2
+            ]
+          },
+          "hint": "Es sind 2 Antworten richtig. Achte genau auf die beiden Grenzwerte 180° und 360° – sie haben eigene Namen!",
+          "explanation": "Ein erhabener Winkel liegt streng zwischen 180° und 360° (180° < α < 360°). 180° ist ein gestreckter Winkel, 360° ist ein voller Winkel.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 55,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 109,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Winkel an der Uhr",
+          "prompt": "Wie groß ist der größere (erhabene) Winkel, den Stunden- und Minutenzeiger einer analogen Uhr um genau 4:00 Uhr einschließen? (Angabe in Grad)",
+          "data": {
+            "accepted_answers": [
+              "240",
+              "240°",
+              "240 °",
+              "240 Grad"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Winkel in Grad (z. B. 210°) …"
+          },
+          "hint": "1 volle Stunde auf der Uhr entspricht 360° : 12 = 30°. Berechne zuerst den kleineren Winkel für 4 Stunden und ziehe ihn von 360° ab.",
+          "explanation": "Um 4:00 Uhr beträgt der kleinere Winkel 4 · 30° = 120°. Da sich beide Uhrzeigerwinkel zu 360° ergänzen, ist der größere Winkel 360° - 120° = 240°.",
+          "points": 2,
+          "difficulty": 3,
+          "sort_order": 56,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 110,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Erhabene Winkel konstruieren",
+          "prompt": "Du möchtest den erhabenen Winkel α = 230° mithilfe der 180°-Methode (Zerlegung in 180° + Restwinkel) konstruieren. Wie groß ist der Restwinkel, den du über den gestreckten Winkel hinaus mit dem Geodreieck abträgst (in Grad)?",
+          "data": {
+            "accepted_answers": [
+              "50",
+              "50°",
+              "50 °",
+              "50 Grad"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Restwinkel in Grad …"
+          },
+          "hint": "Rechne 230° - 180°.",
+          "explanation": "Bei der 180°-Methode zerlegt man den erhabenen Winkel in 180° + Restwinkel: 230° = 180° + 50°. Man verlängert den ersten Schenkel (180°) und trägt daran 50° weiter ab.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 57,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 111,
+          "test_id": 4,
+          "qtype": "flashcard",
+          "topic": "Winkel messen und Uhrzeiger-Winkel",
+          "prompt": "Schularbeits-Aufgabe – Fehlersuche: Ein Schüler hat für die beiden Winkel zwischen den Uhrzeigern notiert: a) um 3:00 Uhr: 80° und 280°; b) um 5:00 Uhr: 130° und 210°. 1) Finde und korrigiere die Fehler mithilfe der 30°-Regel und der 360°-Kontrolle. 2) Erkläre kurz, wie man beim Messen mit dem Geodreieck sicher die richtige der beiden Skalen wählt.",
+          "data": {
+            "model_answer": "1) Korrektur:\n- a) Um 3:00 Uhr gilt 3 · 30° = 90° (rechter Winkel) und 360° - 90° = 270°. (80° und 280° ergeben zwar 360°, stimmen aber nicht für 3 Stunden.)\n- b) Um 5:00 Uhr gilt 5 · 30° = 150° und 360° - 150° = 210°. (Bei 130° + 210° = 340° fällt der Fehler schon durch die 360°-Kontrolle auf!)\n2) Skalenwahl am Geodreieck: Zuerst abschätzen, ob der Winkel spitz (< 90°) oder stumpf (> 90°) ist. Beim spitzen Winkel liest man den kleineren Wert ab, beim stumpfen Winkel den größeren Wert.",
+            "key_points": [
+              "3:00 Uhr korrekt als 90° und 270° bestimmt",
+              "5:00 Uhr korrekt als 150° und 210° bestimmt und 360°-Kontrolle angewendet",
+              "Skalenwahl am Geodreieck über spitz (< 90°) vs. stumpf (> 90°) erklärt"
+            ]
+          },
+          "hint": "Jede volle Stunde sind 30° (360° : 12). Beide Winkel zusammen müssen immer genau 360° ergeben.",
+          "explanation": "Schätze jeden Winkel vor dem Messen kurz ein (spitz oder stumpf) und kontrolliere Uhrzeiger-Winkel immer rechnerisch über 30° pro Stunde und die Summe 360°.",
+          "points": 3,
+          "difficulty": 3,
+          "sort_order": 58,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 112,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Kreis – Radius und Durchmesser",
+          "prompt": "Ein Kreis k hat den Durchmesser d = 9,4 cm. Berechne den Radius r in cm (mit Beistrich).",
+          "data": {
+            "accepted_answers": [
+              "4,7",
+              "4,7 cm",
+              "4,7cm"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Radius in cm …"
+          },
+          "hint": "Der Radius ist genau halb so groß wie der Durchmesser: r = d : 2.",
+          "explanation": "Es gilt d = 2 · r bzw. r = d : 2. Also ist r = 9,4 cm : 2 = 4,7 cm. Achte beim Zeichnen mit dem Zirkel immer darauf, den Radius (nicht den Durchmesser) einzustellen!",
+          "points": 1,
+          "difficulty": 1,
+          "sort_order": 59,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 113,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Konzentrische Kreise",
+          "prompt": "Zwei konzentrische Kreise haben denselben Mittelpunkt M. Der innere Kreis hat den Radius r1 = 28 mm, der Abstand zwischen den beiden Kreislinien beträgt a = 17 mm. Berechne den Durchmesser d2 des äußeren Kreises (in mm).",
+          "data": {
+            "accepted_answers": [
+              "90",
+              "90 mm",
+              "90mm"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Durchmesser d2 in mm …"
+          },
+          "hint": "Berechne zuerst den größeren Radius r2 = r1 + a und verdopple ihn anschließend zum Durchmesser d2 = 2 · r2.",
+          "explanation": "Aus a = r2 - r1 folgt r2 = r1 + a = 28 mm + 17 mm = 45 mm. Der Durchmesser des äußeren Kreises ist d2 = 2 · 45 mm = 90 mm.",
+          "points": 2,
+          "difficulty": 3,
+          "sort_order": 60,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 114,
+          "test_id": 4,
+          "qtype": "multi_select",
+          "topic": "Kreis und Kreisteile",
+          "prompt": "Welche Aussagen über Kreise, Punkte und Kreisteile sind richtig?",
+          "data": {
+            "options": [
+              "Der Durchmesser ist die längste Sehne eines Kreises.",
+              "Konzentrische Kreise haben denselben Mittelpunkt M.",
+              "Ein Kreissektor wird von einer Sehne und einem Kreisbogen begrenzt.",
+              "Liegt ein Punkt P innerhalb der Kreisfläche (P ∉ k), so gilt d(M, P) < r."
+            ],
+            "correct_indices": [
+              0,
+              1,
+              3
+            ]
+          },
+          "hint": "Es sind 3 Aussagen richtig. Unterscheide genau zwischen Kreissektor (Tortenstück) und Kreissegment (Brotscheibe).",
+          "explanation": "Ein Kreissektor wird von zwei Radien und einem Kreisbogen begrenzt (nicht von einer Sehne – das ist das Kreissegment). Alle anderen drei Aussagen treffen zu.",
+          "points": 2,
+          "difficulty": 3,
+          "sort_order": 61,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 115,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Kreissegment und Zentriwinkel",
+          "prompt": "Eine Sehne s teilt einen Kreis in ein kleines und ein großes Kreissegment. Der Zentriwinkel des kleinen Kreissegments beträgt α = 84°. Wie groß ist der Zentriwinkel β des großen Kreissegments (in Grad)?",
+          "data": {
+            "accepted_answers": [
+              "276",
+              "276°",
+              "276 °",
+              "276 Grad"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Zentriwinkel in Grad …"
+          },
+          "hint": "Die beiden Zentriwinkel ergeben zusammen einen vollen Kreis (360°).",
+          "explanation": "Zusammen bilden beide Kreissegmente den ganzen Kreis, daher gilt α + β = 360°. Somit ist β = 360° - 84° = 276°.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 62,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 116,
+          "test_id": 4,
+          "qtype": "ordering",
+          "topic": "Kreissegment konstruieren",
+          "prompt": "Bringe die Schritte zur Konstruktion eines Kreissegments mit gegebenem Radius r und Sehnenlänge s in die richtige Reihenfolge:",
+          "data": {
+            "items": [
+              "Einen Kreis mit Mittelpunkt M und Radius r zeichnen und einen Startpunkt S1 auf der Kreislinie wählen.",
+              "Die gegebene Sehnenlänge s in den Zirkel nehmen.",
+              "Mit dem Zirkel in S1 einstechen und die Sehnenlänge auf der Kreislinie abschlagen, um S2 zu erhalten.",
+              "Die Punkte S1 und S2 zur Sehne s verbinden und das Kreissegment kennzeichnen."
+            ]
+          },
+          "hint": "Zuerst braucht man die Kreislinie mit einem Startpunkt S1, erst danach wird die Sehnenlänge abgeschlagen.",
+          "explanation": "Um eine Sehne bestimmter Länge s im Kreis zu zeichnen, sticht man mit der Zirkelöffnung s in einem Punkt S1 der Kreislinie ein und schlägt S2 auf der Kreislinie ab.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 63,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 117,
+          "test_id": 4,
+          "qtype": "multiple_choice",
+          "topic": "Kreisteile – Regelmäßiges Sechseck",
+          "prompt": "Um ein regelmäßiges Sechseck in einen Kreis mit Radius r zu konstruieren, schlägt man den Radius r sechsmal hintereinander als Sehne auf der Kreislinie ab. Wie groß ist der Zentriwinkel jedes der 6 gleichen Kreissektoren?",
+          "data": {
+            "options": [
+              "60°",
+              "45°",
+              "90°",
+              "30°"
+            ],
+            "correct_index": 0
+          },
+          "hint": "Teile den vollen Winkel eines Kreises (360°) durch 6.",
+          "explanation": "Ein voller Kreis (360°) wird in 6 gleich große Kreissektoren geteilt: 360° : 6 = 60°. Verbindet man die 6 Schnittpunkte, entsteht ein regelmäßiges Sechseck.",
+          "points": 1,
+          "difficulty": 2,
+          "sort_order": 64,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 118,
+          "test_id": 4,
+          "qtype": "matching",
+          "topic": "Lagebeziehung zweier Kreise",
+          "prompt": "Zwei Kreise haben die Mittelpunkte M1, M2 und die Radien r1, r2 (mit r1 > r2). Ordne jede Bedingung für den Mittelpunktabstand d(M1, M2) der richtigen Lage zu:",
+          "data": {
+            "pairs": [
+              {
+                "left": "d(M1, M2) = 0",
+                "right": "Die Kreise sind konzentrisch (derselbe Mittelpunkt)."
+              },
+              {
+                "left": "d(M1, M2) = r1 + r2",
+                "right": "Die Kreise berühren einander von außen in genau einem Punkt."
+              },
+              {
+                "left": "d(M1, M2) > r1 + r2",
+                "right": "Die Kreise liegen auseinander (kein gemeinsamer Punkt)."
+              },
+              {
+                "left": "d(M1, M2) < r1 - r2",
+                "right": "Der kleinere Kreis liegt vollständig innerhalb des größeren Kreises."
+              }
+            ]
+          },
+          "hint": "Vergleiche den Abstand der Mittelpunkte mit der Summe (r1 + r2) bzw. der Differenz (r1 - r2) der Radien.",
+          "explanation": "Der Abstand d(M1, M2) entscheidet über die Lage zweier Kreise: 0 → konzentrisch, < r1 - r2 → einer im anderen, = r1 + r2 → Berührung von außen, > r1 + r2 → liegen auseinander.",
+          "points": 2,
+          "difficulty": 3,
+          "sort_order": 65,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 119,
+          "test_id": 4,
+          "qtype": "matching",
+          "topic": "Lage zwischen Kreis und Gerade",
+          "prompt": "Ordne die Fachbegriffe zur Lage von Geraden und Strecken am Kreis (Mittelpunkt M, Radius r) ihrer richtigen Beschreibung zu:",
+          "data": {
+            "pairs": [
+              {
+                "left": "Sekante",
+                "right": "schneidet den Kreis in 2 Punkten; d(M, g) < r"
+              },
+              {
+                "left": "Tangente",
+                "right": "berührt den Kreis in genau 1 Punkt; d(M, g) = r"
+              },
+              {
+                "left": "Passante",
+                "right": "hat keinen gemeinsamen Punkt mit dem Kreis; d(M, g) > r"
+              },
+              {
+                "left": "Sehne",
+                "right": "Verbindungsstrecke der beiden Schnittpunkte einer Sekante mit der Kreislinie"
+              }
+            ]
+          },
+          "hint": "Lateinische Eselsbrücke: „secare“ = schneiden, „tangere“ = berühren, „passare“ = vorbeigehen.",
+          "explanation": "Sekante (2 Schnittpunkte, d < r), Tangente (1 Berührpunkt, d = r, steht normal auf den Radius) und Passante (0 gemeinsame Punkte, d > r).",
+          "points": 2,
+          "difficulty": 1,
+          "sort_order": 66,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 120,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Lage zwischen Kreis und Gerade",
+          "prompt": "Ein Kreis k mit Mittelpunkt M hat den Durchmesser d = 7,4 cm. Eine Gerade t ist eine Tangente an diesen Kreis. Wie groß ist der Normalabstand d(M, t) in Millimetern (mm)?",
+          "data": {
+            "accepted_answers": [
+              "37",
+              "37 mm",
+              "37mm"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Abstand in mm …"
+          },
+          "hint": "Achtung, doppelter Schritt: Wandle zuerst den Durchmesser in Millimeter um (oder halbiere zuerst zum Radius r) – bei einer Tangente gilt d(M, t) = r!",
+          "explanation": "Zuerst wird aus dem Durchmesser der Radius berechnet: r = 7,4 cm : 2 = 3,7 cm = 37 mm. Da eine Tangente den Kreis berührt und normal auf den Radius steht, gilt d(M, t) = r = 37 mm.",
+          "points": 2,
+          "difficulty": 3,
+          "sort_order": 67,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 121,
+          "test_id": 4,
+          "qtype": "multi_select",
+          "topic": "Lage zwischen Kreis und Gerade",
+          "prompt": "Ein Kreis k mit Mittelpunkt M hat den Radius r = 4,5 cm. Für vier Geraden sind ihre Normalabstände zum Mittelpunkt M gegeben. Welche Aussagen treffen zu?",
+          "data": {
+            "options": [
+              "Gerade g1 mit d(M, g1) = 4,5 cm ist eine Tangente.",
+              "Gerade g2 mit d(M, g2) = 3,8 cm ist eine Sekante.",
+              "Gerade g3 mit d(M, g3) = 4,8 cm ist eine Sekante.",
+              "Gerade g4 mit d(M, g4) = 6,0 cm ist eine Passante."
+            ],
+            "correct_indices": [
+              0,
+              1,
+              3
+            ]
+          },
+          "hint": "Es sind 3 Aussagen richtig. Vergleiche jeden Abstand sorgfältig mit r = 4,5 cm!",
+          "explanation": "Für r = 4,5 cm gilt: 4,5 = r → Tangente; 3,8 < r → Sekante; 4,8 > r → Passante (nicht Sekante!); 6,0 > r → Passante.",
+          "points": 2,
+          "difficulty": 3,
+          "sort_order": 68,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 122,
+          "test_id": 4,
+          "qtype": "flashcard",
+          "topic": "Lage zwischen Kreis und Gerade",
+          "prompt": "Schularbeits-Aufgabe: Ein Kreis k hat den Durchmesser d = 8 cm. Eine Gerade g hat vom Mittelpunkt M den Normalabstand d(M, g) = 45 mm. 1) Bestimme rechnerisch, ob g eine Sekante, Tangente oder Passante ist, und begründe deine Antwort. 2) Beschreibe kurz, wie du den Normalabstand d(M, g) in einer Zeichnung mit dem Geodreieck exakt abmisst.",
+          "data": {
+            "model_answer": "1) Zuerst den Radius berechnen und in gleiche Einheiten umrechnen: r = d : 2 = 8 cm : 2 = 4 cm = 40 mm. Da d(M, g) = 45 mm > 40 mm = r ist, geht die Gerade am Kreis vorbei und ist eine Passante.\n2) Messen mit dem Geodreieck: Den Mittelstrich (Nulllinie) des Geodreiecks genau auf die Gerade g legen, das Geodreieck entlang von g verschieben, bis die Zeichenkante durch den Mittelpunkt M geht, und den Abstand d(M, g) direkt an der Skala ablesen.",
+            "key_points": [
+              "Radius korrekt aus Durchmesser berechnet (r = 4 cm = 40 mm)",
+              "Einheiten angeglichen (mm und cm) und korrekt als Passante (45 mm > 40 mm) begründet",
+              "Korrektes Anlegen des Geodreiecks (Mittelstrich auf g, Zeichenkante durch M)"
+            ]
+          },
+          "hint": "Vergiss nicht: Gegeben ist der Durchmesser d in cm, der Abstand aber in mm! Immer zuerst r = d : 2 und gleiche Einheiten herstellen.",
+          "explanation": "Typische Schularbeits-Falle: Durchmesser statt Radius und unterschiedliche Längeneinheiten (cm vs. mm). Immer zuerst beides angleichen, dann mit r vergleichen.",
+          "points": 3,
+          "difficulty": 3,
+          "sort_order": 69,
+          "updated_at": "2026-12-18T16:14:44+01:00"
+        },
+        {
+          "id": 123,
+          "test_id": 4,
+          "qtype": "text_input",
+          "topic": "Formeln anwenden",
+          "prompt": "Bei Barzahlung gilt für den zu bezahlenden Betrag B die Formel B = P - R (P = ursprünglicher Preis, R = Rabatt). Ein Fahrrad kostet ursprünglich P = 340 € und du bezahlst bei Barzahlung B = 315 €. Berechne den Rabatt R in Euro.",
+          "data": {
+            "accepted_answers": [
+              "25",
+              "25 €",
+              "25€",
+              "25 Euro"
+            ],
+            "case_sensitive": false,
+            "placeholder": "Rabatt in € eingeben …"
+          },
+          "hint": "Setze P = 340 und B = 315 in die Formel B = P - R ein und überlege, welcher Betrag von 340 abgezogen wurde.",
+          "explanation": "Setzt man die bekannten Werte in B = P - R ein, erhält man 315 = 340 - R. Mit der Umkehroperation R = P - B = 340 - 315 ergibt sich ein Rabatt von 25 €.",
+          "points": 1,
+          "difficulty": 1,
+          "sort_order": 70,
+          "updated_at": "2026-12-18T20:35:18+01:00"
+        },
+        {
+          "id": 124,
+          "test_id": 4,
+          "qtype": "matching",
+          "topic": "Formeln anwenden",
+          "prompt": "Ordne jeder Sachsituation die passende Formel für die gesuchte Größe zu:",
+          "data": {
+            "pairs": [
+              {
+                "left": "Steuer (S) aus Bruttolohn (B) und Nettolohn (N)",
+                "right": "S = B - N"
+              },
+              {
+                "left": "Bruttospielzeit (B) aus Nettospielzeit (N) und Pausen (P)",
+                "right": "B = N + P"
+              },
+              {
+                "left": "Barzahlungspreis (B) aus ursprünglichem Preis (P) und Rabatt (R)",
+                "right": "B = P - R"
+              },
+              {
+                "left": "Anzahl der Burschen (b) aus Gesamtpersonen (p) und Mädchen (m)",
+                "right": "b = p - m"
+              }
+            ]
+          },
+          "hint": "Überlege bei jeder Situation zuerst, welche Größe das Ganze ist und welche Größen Teile davon sind.",
+          "explanation": "Brutto ist immer das Ganze und ergibt sich aus der Summe der Teile (z. B. Bruttospielzeit = Nettospielzeit + Pausen). Sucht man hingegen einen Teil (wie die Steuer S oder die Anzahl der Burschen b) oder zieht man einen Rabatt R ab, muss man subtrahieren.",
+          "points": 2,
+          "difficulty": 1,
+          "sort_order": 71,
+          "updated_at": "2026-12-18T20:35:18+01:00"
+        },
+        {
+          "id": 125,
+          "test_id": 4,
+          "qtype": "ordering",
+          "topic": "Formeln anwenden",
+          "prompt": "Bringe die Schritte zum Berechnen der fehlenden Steuer S mithilfe der Formel B = N + S (gegeben: Bruttolohn B = 2 450 €, Nettolohn N = 1 820 €) in die richtige Reihenfolge:",
+          "data": {
+            "items": [
+              "Formel aufschreiben: B = N + S",
+              "Gegebene Werte ohne Einheiten einsetzen: 2 450 = 1 820 + S",
+              "Mit der Umkehroperation die fehlende Größe berechnen: S = 2 450 - 1 820",
+              "Ergebnis mit Einheit angeben: S = 630 €"
+            ]
+          },
+          "hint": "Beginne mit der allgemeinen Formel und setze die bekannten Zahlen ein, bevor du die Umkehroperation ausführst.",
+          "explanation": "Beim Anwenden einer Formel notiert man zuerst die Formel, setzt dann alle bekannten Werte (ohne Einheiten) ein und berechnet anschließend mithilfe der Umkehroperation die gesuchte Größe. Erst im letzten Schritt wird das Ergebnis wieder mit der passenden Einheit (€) angegeben.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 72,
+          "updated_at": "2026-12-18T20:35:18+01:00"
+        },
+        {
+          "id": 126,
+          "test_id": 4,
+          "qtype": "multiple_choice",
+          "topic": "Formeln anwenden",
+          "prompt": "Ein Eishockeyspiel besteht aus 3 Dritteln zu je 20 Minuten Nettospielzeit. Für die Bruttospielzeit B (in Minuten) gilt die Formel B = 60 + P + A (P = Pausen, A = Spielunterbrechungen). Ein Spiel dauert insgesamt B = 135 min, die Pausen dauern zusammen P = 30 min. Wie lange dauern die Spielunterbrechungen A?",
+          "data": {
+            "options": [
+              "35 min",
+              "45 min",
+              "55 min",
+              "75 min"
+            ],
+            "correct_index": 1
+          },
+          "hint": "Addiere zuerst die 60 Minuten Nettospielzeit und die 30 Minuten Pausen und subtrahiere diese Summe von der Bruttospielzeit B.",
+          "explanation": "Setzt man B = 135 und P = 30 in die Formel ein, erhält man 135 = 60 + 30 + A, also 135 = 90 + A. Durch Subtraktion ergibt sich A = 135 - 90 = 45 min für die Spielunterbrechungen.",
+          "points": 2,
+          "difficulty": 2,
+          "sort_order": 73,
+          "updated_at": "2026-12-18T20:35:18+01:00"
+        },
+        {
+          "id": 127,
+          "test_id": 4,
+          "qtype": "flashcard",
+          "topic": "Formeln anwenden",
+          "prompt": "Schularbeits-Aufgabe: Der monatliche Gewinn G eines kleinen Sportgeschäfts ergibt sich aus den Einnahmen E abzüglich der Kosten für Wareneinkauf W, Personal P und Miete M. 1) Stelle eine Formel für den Gewinn G auf. 2) Berechne den Gewinn G für E = 18 500 €, W = 9 200 €, P = 4 800 € und M = 1 650 €. 3) Im nächsten Monat betragen die Einnahmen E = 16 000 €, der Wareneinkauf W = 8 400 € und die Miete M = 1 650 €. Der Gewinn liegt bei G = 1 150 €. Berechne die Personalkosten P.",
+          "data": {
+            "model_answer": "1) Formel: G = E - W - P - M (oder G = E - (W + P + M)).\n2) Einsetzen: G = 18 500 - (9 200 + 4 800 + 1 650) = 18 500 - 15 650 = 2 850 €. Der Gewinn beträgt 2 850 €.\n3) Gesamtkosten berechnen: 16 000 - 1 150 = 14 850 €. Davon Wareneinkauf und Miete abziehen: P = 14 850 - (8 400 + 1 650) = 14 850 - 10 050 = 4 800 €. Die Personalkosten betragen 4 800 €.",
+            "key_points": [
+              "Korrekte Formel G = E - W - P - M oder G = E - (W + P + M) ohne Einheiten",
+              "Richtige Berechnung der Gesamtkosten (15 650 €) und des Gewinns G = 2 850 €",
+              "Nachvollziehbare Berechnung der Personalkosten P = 4 800 € durch Einsetzen und Umkehroperation",
+              "Vollständige Ergebnisse mit Einheit (€)"
+            ]
+          },
+          "hint": "Fasse alle Ausgaben (W + P + M) als Summe zusammen. Für Teil 3 kannst du zuerst berechnen, wie hoch die gesamten Kosten sind, wenn von 16 000 € Einnahmen genau 1 150 € Gewinn übrig bleiben.",
+          "explanation": "Der Gewinn ist der Betrag, der von den Einnahmen nach Abzug aller Kosten übrig bleibt: G = E - (W + P + M). Lehrer:innen achten bei solchen Aufgaben besonders auf eine korrekte Formel ohne Einheiten, nachvollziehbare Rechenschritte beim Einsetzen und Umformen sowie die richtige Einheit (€) im Endergebnis.",
+          "points": 3,
+          "difficulty": 3,
+          "sort_order": 74,
+          "updated_at": "2026-12-18T20:35:18+01:00"
+        }
+      ]
+    }
+  ],
+  "all_question_ids": [
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127
+  ],
+  "all_test_ids": [
+    4
+  ]
+}
