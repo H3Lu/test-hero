@@ -894,9 +894,52 @@
     localStorage.setItem("lernstudio_theme", next);
   }
 
+  /* ---------- Screen Wake Lock (keep display awake during active exercises & exams) ---------- */
+
+  let wakeLockSentinel = null;
+  let wakeLockRequestPending = false;
+
+  function shouldKeepScreenAwake() {
+    if (document.visibilityState !== "visible") return false;
+    if (state.view === "practice" && state.practice && !state.practice.finished) return true;
+    if (state.view === "exam" && state.exam) return true;
+    return false;
+  }
+
+  async function syncWakeLock() {
+    if (!("wakeLock" in navigator) || !navigator.wakeLock) return;
+    if (shouldKeepScreenAwake()) {
+      if (wakeLockSentinel || wakeLockRequestPending) return;
+      wakeLockRequestPending = true;
+      try {
+        const sentinel = await navigator.wakeLock.request("screen");
+        wakeLockSentinel = sentinel;
+        sentinel.addEventListener("release", () => {
+          if (wakeLockSentinel === sentinel) wakeLockSentinel = null;
+        });
+        if (!shouldKeepScreenAwake() && wakeLockSentinel) {
+          const toRelease = wakeLockSentinel;
+          wakeLockSentinel = null;
+          toRelease.release().catch(() => {});
+        }
+      } catch (_) {
+        // Ignore if blocked by battery saver / browser policy
+      } finally {
+        wakeLockRequestPending = false;
+      }
+    } else if (wakeLockSentinel) {
+      const toRelease = wakeLockSentinel;
+      wakeLockSentinel = null;
+      try {
+        await toRelease.release();
+      } catch (_) {}
+    }
+  }
+
   /* ---------- Render Router ---------- */
 
   function render() {
+    syncWakeLock();
     if (!state.bundle) {
       $root.innerHTML =
         state.syncStatus === "offline"
@@ -1888,6 +1931,7 @@
   }
 
   function renderPractice() {
+    syncWakeLock();
     const p = state.practice;
     if (!p) {
       state.view = "dashboard";
@@ -2173,6 +2217,7 @@
   }
 
   function renderExam() {
+    syncWakeLock();
     const ex = state.exam;
     if (!ex) {
       state.view = "dashboard";
@@ -2636,6 +2681,8 @@
     state.syncStatus = "offline";
     updateSyncPill();
   });
+  document.addEventListener("visibilitychange", () => syncWakeLock());
+  window.addEventListener("pagehide", () => syncWakeLock());
 
   document.addEventListener("keydown", (e) => {
     if (isModalOpen()) {

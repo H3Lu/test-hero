@@ -1,5 +1,5 @@
 /* LernStudio Learning PWA Service Worker (works at root / AND under subpaths like /repo-name/ on GitHub Pages) */
-const CACHE_NAME = "lernstudio-learn-v10";
+const CACHE_NAME = "lernstudio-learn-v11";
 const SHELL_ASSETS = [
   "./",
   "./static/styles.css",

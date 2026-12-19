@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-18T21:01:52+01:00",
+  "synced_at": "2026-12-19T08:34:26+01:00",
   "subjects": [
     {
       "id": 1,
@@ -109,7 +109,7 @@
       "title": "2. Mathematik Schularbeit",
       "exam_type": "Test",
       "exam_date": "2026-12-21",
-      "days_until": 3,
+      "days_until": 2,
       "grade_level": "1. Klasse Gymnasium",
       "description": "2. Mathematik-Schularbeit (1. Klasse Gymnasium): Variable, Terme, Gleichungen und Formeln (inkl. Brutto/Netto), Rechnen mit der Zeit sowie Geometrische Figuren (Strecke/Strahl/Gerade, Parallelität & Normalität, Rechteck & Quadrat, Winkel, Kreis & Kreisteile, Sekante/Tangente/Passante).",
       "time_limit_minutes": 25,
